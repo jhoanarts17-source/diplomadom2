@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/monster_luminance.png",
+  "resources": {
+    "originalImage": "monster_original.png",
+    "croppedImage": "monster_cropped.png",
+    "thumbnailImage": "monster_thumbnail.png",
+    "luminanceImage": "monster_luminance.png"
+  },
+  "name": "monster",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 0,
+    "left": 18,
+    "width": 557,
+    "height": 743,
+    "isRotated": false,
+    "originalWidth": 592,
+    "originalHeight": 743
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1795885274907,
+  "updated": 1795885274907
+}
